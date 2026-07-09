@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML Slide PDF Fonts"
+  short_description: "Export HTML slides to PDF with embedded fonts"
+  default_prompt: "Use $html-slide-pdf-fonts to prepare this HTML slide deck for PDF export without Chinese font fallback."
